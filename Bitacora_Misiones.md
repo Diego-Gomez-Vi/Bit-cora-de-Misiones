@@ -1,5 +1,4 @@
 
-
 # Bitácora de aprendizaje – Ser en Campuslands
 
 ## Sesión 1. Ética laboral
@@ -59,3 +58,35 @@ En ese escenario tomaría la iniciativa de reunir a mis compañeros, identificar
 Aplicaría mi estilo de liderazgo democrático promoviendo la participación de todos los integrantes del equipo. Primero, escucharía las diferentes opiniones y propuestas; posteriormente, analizaríamos las alternativas en conjunto para tomar decisiones mediante acuerdos.
 
 Procuraría que cada persona tenga responsabilidades claras, que exista una comunicación respetuosa y que todos se sientan parte importante del equipo. Mi objetivo sería orientar al grupo sin imponer mis ideas, buscando que las decisiones sean construidas colectivamente y que podamos alcanzar los resultados esperados.
+
+---
+
+## Sesión 3. Trabajo en equipo
+
+### ¿Qué aprendí?
+
+Aprendí que el trabajo en equipo requiere mucho más que reunir personas para desarrollar una actividad. Es necesario mantener una comunicación efectiva, establecer objetivos comunes, distribuir responsabilidades y reconocer las habilidades de cada integrante.
+
+También comprendí que la colaboración, la confianza, el respeto y la capacidad de resolver diferencias son fundamentales para alcanzar buenos resultados. Cada integrante cumple una función importante y el éxito del equipo depende del compromiso y la participación de todos.
+
+### ¿Cómo lo apliqué?
+
+Apliqué estos conocimientos durante el ejercicio desarrollado en clase, en el cual desempeñé el rol de Product Owner. Desde esta responsabilidad debía tener claridad sobre el objetivo del producto, comunicar las necesidades y prioridades del proyecto y procurar que el equipo mantuviera el enfoque en los resultados esperados.
+
+Esta experiencia me permitió comprender la importancia de escuchar las propuestas de los compañeros, transmitir las ideas de manera clara y mantener una visión general del trabajo que estábamos desarrollando.
+
+### ¿A qué me comprometo?
+
+Me comprometo a ser un integrante activo y colaborativo en los equipos de trabajo, mantener una comunicación clara y respetuosa, cumplir con las responsabilidades asignadas y apoyar a mis compañeros cuando sea necesario.
+
+También me comprometo a comprender que los resultados colectivos son tan importantes como los individuales y que el éxito de un equipo depende de la participación y el compromiso de todos.
+
+### Mi compromiso personal
+
+Asumo el compromiso de fortalecer mi capacidad para trabajar con otras personas, reconocer que no siempre tengo la razón y mantener una actitud abierta frente a las ideas y opiniones de los demás. Quiero contribuir a construir equipos donde exista confianza, respeto y disposición para alcanzar objetivos comunes.
+
+### ¿Cuál fue mi aporte al ejercicio de clase y cómo puedo mejorar?
+
+Durante el ejercicio de clase, mi aporte como Product Owner fue orientar al equipo respecto al objetivo que debíamos alcanzar, comunicar las necesidades del producto y ayudar a establecer las prioridades del trabajo. Considero que este rol me permitió aportar una visión general del proyecto y facilitar que los integrantes comprendieran hacia dónde debíamos dirigir nuestros esfuerzos.
+
+Sin embargo, puedo mejorar fortaleciendo mi comunicación, siendo más preciso al transmitir los requerimientos y escuchando con mayor atención las propuestas del equipo. También puedo trabajar en mi capacidad para priorizar actividades, resolver dudas oportunamente y generar espacios de participación donde todos los integrantes puedan aportar sus ideas.
