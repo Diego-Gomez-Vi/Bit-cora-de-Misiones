@@ -1,4 +1,5 @@
 
+
 # Bitácora de aprendizaje – Ser en Campuslands
 
 ## Sesión 1. Ética laboral
@@ -22,3 +23,39 @@ Me comprometo a actuar siempre con honestidad y responsabilidad, respetar las op
 ### Mi compromiso personal
 
 Asumo el compromiso de ser una persona íntegra, que actúa correctamente no solamente cuando está siendo observada, sino también cuando nadie está pendiente de sus acciones. Quiero que mis decisiones y comportamientos reflejen mis principios y valores.
+
+---
+
+## Sesión 2. Liderazgo
+
+### ¿Qué aprendí?
+
+Aprendí que un buen líder no necesariamente es quien tiene un cargo de autoridad, sino quien tiene la capacidad de orientar, motivar y generar confianza en otras personas. Conocí las características y habilidades que debe desarrollar un líder, como la comunicación asertiva, la empatía, la responsabilidad, la capacidad de escucha y la toma de decisiones.
+
+También aprendí sobre los diferentes tipos de liderazgo y comprendí la importancia del trabajo en equipo, la colaboración y la participación de todos los integrantes para alcanzar objetivos comunes.
+
+### ¿Cómo lo apliqué?
+
+Puedo aplicar estos conocimientos en mi vida laboral y personal, participando activamente en los trabajos grupales, escuchando las opiniones de los demás, aportando ideas y colaborando para encontrar soluciones.
+
+Considero que mi experiencia laboral también me ha permitido comprender la importancia del liderazgo, especialmente al coordinar actividades, orientar personas y tomar decisiones que contribuyan al cumplimiento de los objetivos.
+
+### ¿A qué me comprometo?
+
+Me comprometo a fortalecer mis habilidades de liderazgo, mejorar mi comunicación, escuchar con atención a los demás y participar de manera más activa en las actividades grupales. También me comprometo a respetar las diferentes opiniones y contribuir a la construcción de acuerdos.
+
+### Mi compromiso personal
+
+Asumo el compromiso de desarrollar un liderazgo basado en el respeto, la confianza y la participación. Quiero aprender a influir positivamente en las personas, reconociendo que liderar también significa escuchar, apoyar y ayudar a los demás a crecer.
+
+### Situación en la que debo liderar sin tener un cargo
+
+Una situación en la que podría ejercer liderazgo sin tener un cargo formal sería cuando, en un entorno laboral, un equipo de trabajo enfrenta dificultades para cumplir una actividad importante debido a la falta de organización, comunicación o claridad en las responsabilidades.
+
+En ese escenario tomaría la iniciativa de reunir a mis compañeros, identificar las dificultades, escuchar sus propuestas y buscar alternativas que permitan organizar mejor el trabajo. También ayudaría a identificar las fortalezas de cada integrante para distribuir las actividades de manera adecuada y alcanzar el objetivo común, sin necesidad de imponer mi autoridad.
+
+### ¿Qué haría aplicando mi estilo de liderazgo democrático?
+
+Aplicaría mi estilo de liderazgo democrático promoviendo la participación de todos los integrantes del equipo. Primero, escucharía las diferentes opiniones y propuestas; posteriormente, analizaríamos las alternativas en conjunto para tomar decisiones mediante acuerdos.
+
+Procuraría que cada persona tenga responsabilidades claras, que exista una comunicación respetuosa y que todos se sientan parte importante del equipo. Mi objetivo sería orientar al grupo sin imponer mis ideas, buscando que las decisiones sean construidas colectivamente y que podamos alcanzar los resultados esperados.
