@@ -1,5 +1,4 @@
 
-
 # Bitácora de aprendizaje – Ser en Campuslands
 
 ## Sesión 1. Ética laboral
@@ -118,3 +117,36 @@ También me comprometo a desarrollar mi escucha activa, tener paciencia al expli
 
 Asumo el compromiso de ser una persona que no solamente sepa transmitir sus conocimientos, sino que también tenga la capacidad de hacerse entender. Quiero fortalecer mi comunicación para compartir mis ideas, conocimientos y experiencias de manera efectiva, tanto en mi vida personal como en mi futuro entorno profesional.
 
+---
+
+## Sesión 5. Resolución de problemas
+
+### ¿Qué aprendí?
+
+Aprendí que la resolución de problemas requiere analizar las situaciones de manera objetiva, identificar sus causas y comprender los diferentes factores que pueden estar involucrados antes de tomar una decisión.
+
+Durante la clase conocí diferentes tipos de conflictos que pueden presentarse en el entorno laboral, como los conflictos estructurales, de intereses, de valores y morales. Comprendí que cada conflicto tiene características particulares y que identificarlos correctamente es importante para encontrar soluciones adecuadas.
+
+También entendí que no todos los problemas deben abordarse de la misma manera, por lo que es necesario escuchar a las partes involucradas, analizar los diferentes puntos de vista y buscar alternativas que permitan resolver las diferencias de manera constructiva.
+
+### ¿Cómo lo apliqué?
+
+Apliqué estos conocimientos durante el ejercicio desarrollado en clase, en el que analizamos diferentes situaciones de la vida laboral y debíamos identificar qué tipo de conflicto se presentaba en cada caso.
+
+Esta actividad me permitió desarrollar mi capacidad de análisis, reconocer que detrás de un problema pueden existir diferentes causas y comprender la importancia de no apresurarse a emitir juicios sin antes evaluar las circunstancias y los intereses de las personas involucradas.
+
+### ¿A qué me comprometo?
+
+Me comprometo a desarrollar una mayor capacidad de análisis frente a las situaciones problemáticas, evitar tomar decisiones apresuradas y escuchar las diferentes perspectivas antes de emitir una opinión.
+
+También me comprometo a afrontar los conflictos de manera respetuosa y constructiva, buscando soluciones que contribuyan al bienestar de las personas involucradas y al cumplimiento de los objetivos comunes.
+
+### Mi compromiso personal
+
+Asumo el compromiso de enfrentar las dificultades con una actitud positiva, mantener la calma ante situaciones de conflicto y procurar que mis decisiones estén fundamentadas en el análisis, el respeto y la objetividad. Quiero fortalecer mi capacidad para convertir los problemas en oportunidades de aprendizaje y mejora.
+
+### ¿Cómo puedo aplicar estos conocimientos en mi entorno laboral?
+
+En mi entorno laboral puedo aplicar estos conocimientos cuando se presenten diferencias entre compañeros, desacuerdos sobre la distribución de responsabilidades o situaciones en las que existan intereses contrapuestos. Ante estos escenarios, procuraría identificar primero el origen del conflicto, escuchar a las personas involucradas y analizar las posibles alternativas de solución.
+
+Considero que reconocer si se trata de un conflicto estructural, de intereses, de valores o moral permite comprender mejor la situación y actuar de manera más acertada, evitando que las diferencias se conviertan en problemas mayores que afecten el ambiente laboral y el trabajo en equipo.
