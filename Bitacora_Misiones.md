@@ -1,4 +1,5 @@
 
+
 # Bitácora de aprendizaje – Ser en Campuslands
 
 ## Sesión 1. Ética laboral
@@ -90,3 +91,30 @@ Asumo el compromiso de fortalecer mi capacidad para trabajar con otras personas,
 Durante el ejercicio de clase, mi aporte como Product Owner fue orientar al equipo respecto al objetivo que debíamos alcanzar, comunicar las necesidades del producto y ayudar a establecer las prioridades del trabajo. Considero que este rol me permitió aportar una visión general del proyecto y facilitar que los integrantes comprendieran hacia dónde debíamos dirigir nuestros esfuerzos.
 
 Sin embargo, puedo mejorar fortaleciendo mi comunicación, siendo más preciso al transmitir los requerimientos y escuchando con mayor atención las propuestas del equipo. También puedo trabajar en mi capacidad para priorizar actividades, resolver dudas oportunamente y generar espacios de participación donde todos los integrantes puedan aportar sus ideas.
+
+---
+
+## Sesión 4. Comunicación eficaz
+
+### ¿Qué aprendí?
+
+Aprendí que la comunicación eficaz no consiste únicamente en transmitir información, sino en lograr que el mensaje sea comprendido por la persona que lo recibe. Comprendí la importancia de utilizar un lenguaje claro, sencillo y adecuado al nivel de conocimiento de nuestro interlocutor.
+
+También aprendí que debemos desarrollar habilidades como la escucha activa, la empatía, la paciencia y la capacidad de adaptar nuestra manera de comunicarnos según las circunstancias. Una buena comunicación requiere asegurarnos de que la otra persona realmente haya comprendido lo que queremos transmitir.
+
+### ¿Cómo lo apliqué?
+
+Apliqué estos conocimientos durante el ejercicio realizado en clase, en el que debíamos explicar conceptos tecnológicos a personas que no tenían conocimientos previos sobre tecnología.
+
+Esta actividad me permitió comprender que no es suficiente dominar un tema, sino que también debemos tener la capacidad de transmitirlo utilizando ejemplos cotidianos, evitando términos técnicos y buscando diferentes maneras de explicar una idea cuando no es comprendida inicialmente.
+
+### ¿A qué me comprometo?
+
+Me comprometo a mejorar mi capacidad de comunicación, expresando mis ideas de manera clara, utilizando un lenguaje adecuado según la persona con la que esté interactuando y prestando mayor atención a la comprensión del mensaje.
+
+También me comprometo a desarrollar mi escucha activa, tener paciencia al explicar conceptos y evitar asumir que todas las personas tienen los mismos conocimientos que yo.
+
+### Mi compromiso personal
+
+Asumo el compromiso de ser una persona que no solamente sepa transmitir sus conocimientos, sino que también tenga la capacidad de hacerse entender. Quiero fortalecer mi comunicación para compartir mis ideas, conocimientos y experiencias de manera efectiva, tanto en mi vida personal como en mi futuro entorno profesional.
+
