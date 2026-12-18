@@ -191,3 +191,41 @@ Considero que esta actitud es una fortaleza, porque me permite afrontar los desa
 Una acción concreta que puedo implementar es desarrollar una mayor empatía hacia las personas, procurando comprender sus sentimientos, situaciones y puntos de vista antes de emitir un juicio o reaccionar ante sus comportamientos.
 
 Quiero aprender a ponerme en el lugar de los demás, escuchar con mayor atención y reconocer que cada persona puede experimentar y expresar sus emociones de manera diferente. Considero que fortalecer mi empatía me ayudará a mejorar mis relaciones personales y laborales.
+
+---
+
+## Sesión 7. Adaptabilidad
+
+### ¿Qué aprendí?
+
+Aprendí que la adaptabilidad es la capacidad de ajustarnos a los cambios y responder de manera positiva ante situaciones nuevas o inesperadas. Comprendí que en los entornos laborales y profesionales los cambios pueden presentarse en cualquier momento y que debemos estar preparados para modificar nuestros planes, estrategias o formas de trabajar.
+
+También entendí que ser adaptable implica tener disposición para aprender, aceptar nuevas ideas y encontrar soluciones cuando las condiciones iniciales de un proyecto cambian.
+
+### ¿Cómo lo apliqué?
+
+Apliqué estos conocimientos durante el ejercicio desarrollado en clase, en el que simulamos una situación laboral donde un cliente cambiaba constantemente los requerimientos de un proyecto.
+
+Esta actividad me permitió comprender la importancia de mantener una actitud flexible, escuchar las nuevas necesidades del cliente, analizar los cambios solicitados y buscar la manera de ajustar el trabajo para cumplir con sus expectativas. También entendí que debemos aprender a manejar la incertidumbre y evitar que los cambios constantes afecten nuestra disposición para trabajar en equipo.
+
+### ¿A qué me comprometo?
+
+Me comprometo a desarrollar una mayor capacidad de adaptación frente a los cambios, mantener una actitud abierta ante nuevos desafíos y estar dispuesto a aprender nuevas herramientas y tecnologías que contribuyan a mi formación profesional.
+
+También me comprometo a no ver los cambios como obstáculos, sino como oportunidades para adquirir conocimientos, mejorar mis habilidades y encontrar nuevas formas de realizar las actividades.
+
+### Mi compromiso personal
+
+Asumo el compromiso de fortalecer mi capacidad de adaptación, tanto en mi formación académica como en mi futuro entorno laboral. Quiero desarrollar una mentalidad abierta al cambio, comprender que no siempre las cosas ocurren como las planeamos y aprender a responder de manera positiva ante las nuevas circunstancias.
+
+### ¿Qué tecnología nueva me comprometo a aprender?
+
+Me comprometo a aprender PostgreSQL, una tecnología de bases de datos que me permitirá ampliar mis conocimientos y fortalecer mis habilidades en el área de desarrollo de software.
+
+Considero que aprender nuevas tecnologías es importante porque el mundo laboral y tecnológico está en constante evolución, por lo que debo mantenerme actualizado y estar preparado para utilizar diferentes herramientas según las necesidades de cada proyecto.
+
+### ¿Cómo voy a aprender esta nueva tecnología?
+
+Para cumplir este compromiso, dedicaré tiempo adicional de estudio cada día, por fuera de las actividades habituales de clase. Mi propósito es avanzar progresivamente en el aprendizaje de PostgreSQL, estudiar sus conceptos fundamentales, practicar consultas SQL y desarrollar pequeños ejercicios que me permitan aplicar los conocimientos adquiridos.
+
+De esta manera, quiero crear un hábito de aprendizaje autónomo que me ayude a fortalecer mis competencias técnicas y a mantener una actitud de aprendizaje continuo.
