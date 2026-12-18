@@ -229,3 +229,49 @@ Considero que aprender nuevas tecnologías es importante porque el mundo laboral
 Para cumplir este compromiso, dedicaré tiempo adicional de estudio cada día, por fuera de las actividades habituales de clase. Mi propósito es avanzar progresivamente en el aprendizaje de PostgreSQL, estudiar sus conceptos fundamentales, practicar consultas SQL y desarrollar pequeños ejercicios que me permitan aplicar los conocimientos adquiridos.
 
 De esta manera, quiero crear un hábito de aprendizaje autónomo que me ayude a fortalecer mis competencias técnicas y a mantener una actitud de aprendizaje continuo.
+
+---
+
+## Sesión 8. Reflexión final – Mi desarrollo personal y profesional
+
+### Reflexión sobre mi desempeño en una entrevista laboral
+
+Si tuviera la oportunidad de participar en una entrevista laboral, considero que podría demostrar mis capacidades, conocimientos y experiencia, pero también las habilidades personales que he venido fortaleciendo durante mi formación en Campuslands.
+
+A partir de los aprendizajes de estas siete sesiones, comprendo que el desempeño profesional no depende únicamente de los conocimientos técnicos, sino también de nuestra capacidad para relacionarnos con otras personas, comunicarnos adecuadamente, trabajar en equipo, resolver problemas y adaptarnos a diferentes situaciones.
+
+Considero que una de mis fortalezas es mantener la tranquilidad y la confianza cuando me enfrento a situaciones difíciles, lo que me permite analizar los problemas y buscar soluciones. Sin embargo, también reconozco que debo continuar trabajando en aspectos como la empatía, la escucha activa y la comprensión de las emociones de los demás.
+
+Esta reflexión me permite identificar que siempre existen oportunidades de mejora y que el crecimiento profesional requiere disposición para aprender, reconocer nuestras fortalezas y trabajar en nuestras debilidades.
+
+### ¿Qué aprendizajes me dejó este proceso?
+
+Estas siete sesiones me permitieron comprender que las habilidades personales y sociales son fundamentales para desenvolverme adecuadamente en un entorno laboral.
+
+Aprendí que la ética laboral orienta nuestras decisiones y comportamientos; que el liderazgo implica generar confianza y orientar a otras personas; que el trabajo en equipo requiere colaboración y compromiso; y que la comunicación eficaz nos permite transmitir nuestras ideas y comprender a los demás.
+
+También comprendí que la resolución de problemas requiere analizar las situaciones antes de tomar decisiones, que la gestión de las emociones nos ayuda a responder adecuadamente ante diferentes circunstancias y que la adaptabilidad es necesaria para afrontar los cambios y aprender continuamente.
+
+En general, este proceso me permitió reflexionar sobre mis capacidades actuales y reconocer que siempre puedo seguir desarrollando nuevas habilidades para mejorar mi desempeño personal y profesional.
+
+### ¿Cómo contribuyen las habilidades de las siete sesiones a mi desarrollo profesional?
+
+Considero que cada una de las habilidades trabajadas contribuye de manera importante a mi futuro desempeño profesional:
+
+- **Ética laboral:** me permite actuar con honestidad, responsabilidad y transparencia, generando confianza en las personas con las que trabajo.
+- **Liderazgo:** me ayuda a tomar la iniciativa, orientar equipos de trabajo y contribuir al cumplimiento de objetivos comunes.
+- **Trabajo en equipo:** fortalece mi capacidad para colaborar, compartir conocimientos y reconocer los aportes de otras personas.
+- **Comunicación eficaz:** me permite expresar mis ideas con claridad, escuchar activamente y transmitir conocimientos de acuerdo con las necesidades de cada persona.
+- **Resolución de problemas:** fortalece mi capacidad de análisis y me permite buscar soluciones ante las dificultades que puedan presentarse en el entorno laboral.
+- **Gestión de las emociones:** me ayuda a mantener la calma, reconocer mis emociones y desarrollar una mayor empatía hacia las personas.
+- **Adaptabilidad:** me permite afrontar los cambios, aprender nuevas tecnologías y responder a las diferentes necesidades que surgen en los proyectos.
+
+### Mi reflexión y compromiso final
+
+Después de realizar este recorrido, considero que mi desarrollo profesional no depende solamente de adquirir conocimientos técnicos, sino también de fortalecer continuamente mis habilidades personales y sociales.
+
+Mi experiencia laboral me ha permitido desarrollar capacidades como la responsabilidad, la organización y la toma de decisiones. Ahora, a través de mi formación en Campuslands, quiero complementar esas capacidades con nuevos conocimientos tecnológicos y habilidades que me permitan desenvolverme mejor en equipos de trabajo y enfrentar los desafíos del sector tecnológico.
+
+Me comprometo a continuar aprendiendo, mantener una actitud abierta al cambio, fortalecer mi empatía y aplicar los valores y habilidades aprendidos en mi vida cotidiana y profesional.
+
+Mi objetivo es convertirme en un profesional integral, que no solamente cuente con los conocimientos técnicos necesarios, sino que también sea capaz de aportar positivamente a las personas, los equipos de trabajo y las organizaciones en las que tenga la oportunidad de desempeñarse.
