@@ -1,4 +1,3 @@
-
 # Bitácora de aprendizaje – Ser en Campuslands
 
 ## Sesión 1. Ética laboral
@@ -150,3 +149,45 @@ Asumo el compromiso de enfrentar las dificultades con una actitud positiva, mant
 En mi entorno laboral puedo aplicar estos conocimientos cuando se presenten diferencias entre compañeros, desacuerdos sobre la distribución de responsabilidades o situaciones en las que existan intereses contrapuestos. Ante estos escenarios, procuraría identificar primero el origen del conflicto, escuchar a las personas involucradas y analizar las posibles alternativas de solución.
 
 Considero que reconocer si se trata de un conflicto estructural, de intereses, de valores o moral permite comprender mejor la situación y actuar de manera más acertada, evitando que las diferencias se conviertan en problemas mayores que afecten el ambiente laboral y el trabajo en equipo.
+
+---
+
+## Sesión 6. Emociones en juego
+
+### ¿Qué aprendí?
+
+Aprendí que reconocer nuestras emociones es importante para comprender cómo reaccionamos ante diferentes situaciones y cómo estas pueden influir en nuestras decisiones y en la relación con las demás personas.
+
+También comprendí que gestionar las emociones no significa evitar sentirlas, sino aprender a identificarlas, entenderlas y manejarlas de manera adecuada, especialmente cuando enfrentamos situaciones difíciles o que requieren mantener la calma.
+
+### ¿Cómo lo apliqué?
+
+Apliqué estos conocimientos durante la actividad desarrollada en clase, en la que tuvimos la oportunidad de reconocer y expresar nuestras emociones a partir de las experiencias vividas.
+
+Durante el desarrollo de la actividad me sentí tranquilo. Considero que esta emoción me permitió participar con naturalidad y reflexionar sobre la manera en que experimento y manejo mis emociones en diferentes circunstancias.
+
+### ¿A qué me comprometo?
+
+Me comprometo a prestar mayor atención a mis emociones, reconocer cómo influyen en mi comportamiento y continuar fortaleciendo mi capacidad para gestionarlas adecuadamente.
+
+También me comprometo a ser más consciente de las emociones de las personas que me rodean, procurando comprender sus situaciones y responder de manera respetuosa.
+
+### Mi compromiso personal
+
+Asumo el compromiso de trabajar en mi inteligencia emocional, procurando mantener el equilibrio ante diferentes situaciones y desarrollar una mayor comprensión hacia los demás. Considero que aprender a gestionar mis emociones es importante tanto para mi crecimiento personal como para mi futuro desempeño profesional.
+
+### ¿Qué emoción experimenté durante la actividad?
+
+La emoción que experimenté durante la actividad fue la tranquilidad. Me sentí tranquilo al realizar el ejercicio, sin experimentar presión o preocupación. Considero que esta emoción refleja, en parte, mi manera habitual de afrontar diferentes situaciones, manteniendo la calma y confiando en mis capacidades.
+
+### ¿Cómo reacciono normalmente cuando me enfrento a una situación difícil?
+
+Cuando me enfrento a una situación difícil, normalmente procuro mantener la calma y tener confianza en que puedo encontrar una solución. No suelo desesperarme fácilmente, sino que intento analizar las circunstancias y buscar la mejor manera de resolver el problema.
+
+Considero que esta actitud es una fortaleza, porque me permite afrontar los desafíos con tranquilidad. Sin embargo, también reconozco que debo tener en cuenta las emociones y perspectivas de las demás personas, ya que no todos reaccionamos de la misma manera ante una dificultad.
+
+### ¿Qué acción concreta puedo realizar para mejorar mi gestión de las emociones?
+
+Una acción concreta que puedo implementar es desarrollar una mayor empatía hacia las personas, procurando comprender sus sentimientos, situaciones y puntos de vista antes de emitir un juicio o reaccionar ante sus comportamientos.
+
+Quiero aprender a ponerme en el lugar de los demás, escuchar con mayor atención y reconocer que cada persona puede experimentar y expresar sus emociones de manera diferente. Considero que fortalecer mi empatía me ayudará a mejorar mis relaciones personales y laborales.
